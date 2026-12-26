@@ -7,7 +7,7 @@
     "start": "next start -p 3001"
   },
   "dependencies": {
-    "@fontsource/figtree": "^5.0.2",
+    "@fontsource/figtree": "^6.0.0",
     "next": "^14.0.0",
     "next-themes": "^0.3.0",
     "nextra": "^2.13.2",
